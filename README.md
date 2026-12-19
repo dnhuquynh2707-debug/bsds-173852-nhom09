@@ -121,20 +121,14 @@ Kết quả mỗi mục kiểm tra là `ĐẠT`, `LỖI` hoặc `CHƯA KIỂM TR
 - Cơ cấu giới tính trong mẫu chưa cân bằng, với nam giới chiếm tỷ lệ cao hơn nữ giới.
 5.2. Giới hạn về phương pháp
 - Nghiên cứu sử dụng dữ liệu khảo sát có sẵn, do đó không thể xác định quan hệ nhân quả giữa các yếu tố và mức độ triệu chứng trầm cảm.
-
-Kết quả hồi quy thể hiện mối liên hệ thống kê sau khi điều chỉnh các biến trong mô hình, không đồng nghĩa với tác động nhân quả.
-
-Mô hình hồi quy Logistic thứ bậc yêu cầu kiểm tra giả định proportional odds. Nếu giả định không được đáp ứng, cần xem xét phương pháp thay thế phù hợp.
-
-Các biến tâm lý – xã hội được sử dụng theo cách phân loại có sẵn trong bộ dữ liệu, vì vậy kết quả phụ thuộc vào cách định nghĩa và mã hóa các nhóm này.
+- Kết quả hồi quy thể hiện mối liên hệ thống kê sau khi điều chỉnh các biến trong mô hình, không đồng nghĩa với tác động nhân quả.
+- Mô hình hồi quy Logistic thứ bậc yêu cầu kiểm tra giả định proportional odds. Nếu giả định không được đáp ứng, cần xem xét phương pháp thay thế phù hợp.
+- Các biến tâm lý – xã hội được sử dụng theo cách phân loại có sẵn trong bộ dữ liệu, vì vậy kết quả phụ thuộc vào cách định nghĩa và mã hóa các nhóm này.
 
 5.3. Giới hạn về phạm vi ứng dụng
-
-Kết quả chỉ phản ánh mối liên hệ trong bộ dữ liệu được phân tích, không đại diện mặc nhiên cho toàn bộ sinh viên.
-
-PHQ-9 là công cụ sàng lọc triệu chứng, không thay thế quy trình chẩn đoán lâm sàng.
-
-Mô hình nghiên cứu không được sử dụng như một công cụ chẩn đoán hoặc thay thế đánh giá của chuyên gia sức khỏe tâm thần.]
+- Kết quả chỉ phản ánh mối liên hệ trong bộ dữ liệu được phân tích, không đại diện mặc nhiên cho toàn bộ sinh viên.
+- PHQ-9 là công cụ sàng lọc triệu chứng, không thay thế quy trình chẩn đoán lâm sàng.
+- Mô hình nghiên cứu không được sử dụng như một công cụ chẩn đoán hoặc thay thế đánh giá của chuyên gia sức khỏe tâm thần.]
 
 ## Lộ trình nộp
 

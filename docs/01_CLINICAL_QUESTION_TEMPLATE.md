@@ -61,7 +61,7 @@ Biến kết quả có năm mức thứ bậc:
 - Công cụ đo lường: PHQ-9.
 - Đơn vị kết quả: mức độ thứ bậc gồm năm nhóm; tổng điểm PHQ-9 được tính theo thang điểm từ 0 đến 27.
 - Thời điểm: sử dụng kết quả khảo sát được ghi nhận trong bộ dữ liệu có sẵn.
-Lưu ý: PHQ-9 đánh giá mức độ triệu chứng thông qua công cụ sàng lọc, không thay thế chẩn đoán lâm sàng về trầm cảm..
+Lưu ý: PHQ-9 đánh giá mức độ triệu chứng thông qua công cụ sàng lọc, không thay thế chẩn đoán lâm sàng về trầm cảm.
 **Câu hỏi nghiên cứu** (một câu hỏi chính)
 - Các yếu tố nhân khẩu học (tuổi, giới tính) và tâm lý – xã hội (chất lượng giấc ngủ, áp lực học tập, áp lực tài chính) có mối liên hệ như thế nào với mức độ triệu chứng trầm cảm ở sinh viên được ghi nhận trong bộ dữ liệu PHQ-9, khi phân tích bằng mô hình hồi quy Logistic thứ bậc?
 

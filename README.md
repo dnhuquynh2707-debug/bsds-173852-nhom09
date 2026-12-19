@@ -27,20 +27,21 @@
   + Phiên bản: 6.
   + DOI: 10.17632/kkzjk253cy.6.
   + Đường dẫn: https://data.mendeley.com/datasets/kkzjk253cy/6
+
 2.2. Quy mô và đặc điểm dữ liệu
 - Bộ dữ liệu gồm 682 quan sát và 16 biến, chứa thông tin khảo sát của sinh viên trong độ tuổi từ 17 đến 26.
 - Các nhóm thông tin chính bao gồm:
- + Đặc điểm nhân khẩu học: tuổi và giới tính.
- + Các câu trả lời thuộc thang đo PHQ-9.
- + Tổng điểm PHQ-9 và mức độ triệu chứng trầm cảm.
- + Các yếu tố tâm lý – xã hội: chất lượng giấc ngủ, áp lực học tập và áp lực tài chính.
- + Biến kết quả PHQ_Severity được chia thành năm mức.
+  + Đặc điểm nhân khẩu học: tuổi và giới tính.
+  + Các câu trả lời thuộc thang đo PHQ-9.
+  + Tổng điểm PHQ-9 và mức độ triệu chứng trầm cảm.
+  + Các yếu tố tâm lý – xã hội: chất lượng giấc ngủ, áp lực học tập và áp lực tài chính.
+  + Biến kết quả PHQ_Severity được chia thành năm mức.
 2.3. Kiểm tra chất lượng dữ liệu
 - Qua kiểm tra ban đầu:
- + Tổng số quan sát: 682.
- + Tổng số biến: 16.
- + Không phát hiện giá trị thiếu.
- + Có 3 bản ghi trùng lặp hoàn toàn.
+  + Tổng số quan sát: 682.
+  + Tổng số biến: 16.
+  + Không phát hiện giá trị thiếu.
+  + Có 3 bản ghi trùng lặp hoàn toàn.
 - Do bộ dữ liệu không cung cấp mã định danh người tham gia, nhóm chưa thể xác định các bản ghi trùng là dữ liệu nhập lặp hay những người tham gia khác nhau có câu trả lời giống hệt nhau. Vì vậy, nhóm giữ lại toàn bộ 682 quan sát trong phân tích chính và dự kiến thực hiện phân tích độ nhạy khi loại các bản ghi trùng.
 2.4. Giấy phép và quyền sử dụng
 - Bộ dữ liệu được phân phối theo giấy phép Creative Commons Attribution 4.0 International (CC BY 4.0).

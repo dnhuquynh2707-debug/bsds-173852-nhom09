@@ -1,7 +1,7 @@
 file,column,description,type,unit,valid_range
-data/processed/phq9_6_variables_clean.csv,Age,"Tuổi của sinh viên tham gia khảo sát (min=17, max=26, mean=21.39)",integer,years,17..26
-data/processed/phq9_6_variables_clean.csv,Gender,"Giới tính tự báo cáo (Male, Female)",string,category,Male|Female
-data/processed/phq9_6_variables_clean.csv,PHQ_Severity_code,"Mã mức độ trầm cảm theo PHQ-9 (1=Minimal, 2=Mild, 3=Moderate, 4=Moderately severe, 5=Severe)",integer,code,1..5
-data/processed/phq9_6_variables_clean.csv,Sleep_Quality_code,"Mã chất lượng giấc ngủ tự báo cáo (1=Good, 2=Average, 3=Bad, 4=Worst)",integer,code,1..4
-data/processed/phq9_6_variables_clean.csv,Study_Pressure_code,"Mã áp lực học tập tự báo cáo (1=Good, 2=Average, 3=Bad, 4=Worst)",integer,code,1..4
-data/processed/phq9_6_variables_clean.csv,Financial_Pressure_code,"Mã áp lực tài chính tự báo cáo (1=Good, 2=Average, 3=Bad, 4=Worst)",integer,code,1..4
+data/processed/PHQ-9_Dataset_5th Clean (2).csv,Age,"Tuổi của sinh viên tham gia khảo sát (min=17, max=26, mean=21.39)",integer,years,17..26
+data/processed/PHQ-9_Dataset_5th Clean (2).csv,Gender,"Giới tính tự báo cáo (Male, Female)",string,category,Male|Female
+data/processed/PHQ-9_Dataset_5th Clean (2).csv,PHQ_Severity_code,"Mã mức độ trầm cảm theo PHQ-9 (1=Minimal, 2=Mild, 3=Moderate, 4=Moderately severe, 5=Severe)",integer,code,1..5
+data/processed/PHQ-9_Dataset_5th Clean (2).csv,Sleep_Quality_code,"Mã chất lượng giấc ngủ tự báo cáo (1=Good, 2=Average, 3=Bad, 4=Worst)",integer,code,1..4
+data/processed/PHQ-9_Dataset_5th Clean (2).csv,Study_Pressure_code,"Mã áp lực học tập tự báo cáo (1=Good, 2=Average, 3=Bad, 4=Worst)",integer,code,1..4
+data/processed/PHQ-9_Dataset_5th Clean (2).csv,Financial_Pressure_code,"Mã áp lực tài chính tự báo cáo (1=Good, 2=Average, 3=Bad, 4=Worst)",integer,code,1..4

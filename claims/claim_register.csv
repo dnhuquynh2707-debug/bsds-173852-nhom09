@@ -1,18 +1,12 @@
 claim_id,claim,evidence_path,effect_or_ci_or_level,p_value,author,reviewer
-claim_id,claim,evidence_path,effect_or_ci_or_level,p_value,author,reviewer
-C01,"Bộ dữ liệu phân tích chính gồm 682 quan sát sinh viên và không có giá trị thiếu.",notebooks/02_eda.ipynb#missing-check,"N = 682, missing = 0 (0.0%)",NA,M01,M02
-C02,"Áp lực học tập có tương quan thuận mức trung bình mạnh nhất với mức độ trầm cảm ở sinh viên.",notebooks/02_eda.ipynb#spearman,"Spearman rho = 0.554, df = 680, N = 682",< 0.001,M01,M02
-C03,"Chất lượng giấc ngủ kém hơn có tương quan thuận mức trung bình với mức độ trầm cảm ở sinh viên.",notebooks/02_eda.ipynb#spearman,"Spearman rho = 0.521, df = 680, N = 682",< 0.001,M01,M02
-C04,"Áp lực tài chính có tương quan thuận mức trung bình với mức độ trầm cảm ở sinh viên.",notebooks/02_eda.ipynb#spearman,"Spearman rho = 0.405, df = 680, N = 682",< 0.001,M01,M02
-C05,"Tuổi không có tương quan có ý nghĩa thống kê với mức độ trầm cảm ở sinh viên.",notebooks/02_eda.ipynb#spearman,"Spearman rho = 0.033, df = 680, N = 682",0.397,M01,M02
-C06,"Các biến giấc ngủ, áp lực học tập và tài chính có tương quan thuận yếu với nhau (cộng tuyến sơ bộ thấp).",notebooks/02_eda.ipynb#inter-predictor,"Spearman rho = 0.233-0.292, df = 680, N = 682",< 0.001,M01,M02
-C07,"Phân bố mức độ trầm cảm khác biệt có ý nghĩa thống kê giữa nam và nữ nhưng mức liên kết yếu.",notebooks/02_eda.ipynb#chi-square,"chi2 = 11.180, df = 4, Cramer's V = 0.128, N = 682",0.025,M01,M02
-C08,"Trong mẫu nghiên cứu, áp lực học tập tập trung nhiều nhất ở mức Average và hai mức Average-Bad chiếm đa số.",notebooks/02_eda.ipynb#study-pressure,"Average = 31.1% (212/682); Average+Bad = 57.6%",NA,M01,M02
-C09,"Trong mẫu nghiên cứu, áp lực tài chính cao nhất ở mức Average và nhóm chịu áp lực Bad-Worst chiếm hơn hai phần năm.",notebooks/02_eda.ipynb#financial-pressure,"Average = 32.6% (222/682); Bad+Worst = 40.7%",NA,M01,M02
-C10,"Phân bố tần số mô tả trên 682 sinh viên cho thấy sự chênh lệch rõ giữa các nhóm đặc điểm, nhưng chưa đủ cơ sở kết luận quan hệ nhân quả.",notebooks/02_eda.ipynb#conclusion,"N = 682, descriptive counts/percentages",NA,M01,M02
-C11,"Áp lực học tập có tương quan thuận mức trung bình mạnh nhất với mức độ trầm cảm ở sinh viên.",notebooks/02_eda.ipynb,"Spearman rho = 0.554, df = 680, N = 682",< 0.001,M01,M02
-C12,"Chất lượng giấc ngủ kém hơn có tương quan thuận mức trung bình với mức độ trầm cảm ở sinh viên.",notebooks/02_eda.ipynb,"Spearman rho = 0.521, df = 680, N = 682",< 0.001,M01,M02
-C13,"Áp lực tài chính có tương quan thuận mức trung bình với mức độ trầm cảm ở sinh viên.",notebooks/02_eda.ipynb,"Spearman rho = 0.405, df = 680, N = 682",< 0.001,M01,M02
-C14,"Tuổi không có tương quan có ý nghĩa thống kê với mức độ trầm cảm ở sinh viên.",notebooks/02_eda.ipynb,"Spearman rho = 0.033, df = 680, N = 682",0.397,M01,M02
-C15,"Các yếu tố giấc ngủ, áp lực học tập và tài chính có tương quan thuận yếu với nhau.",notebooks/02_eda.ipynb,"Spearman rho = 0.233-0.292, N = 682",< 0.001,M01,M02
-C16,"Phân bố mức độ trầm cảm khác biệt có ý nghĩa thống kê giữa nam và nữ nhưng mức liên kết yếu.",notebooks/02_eda.ipynb,"chi2 = 11.180, df = 4, Cramer's V = 0.128, N = 682",0.025,M01,M02
+C01,"Mẫu nghiên cứu gồm 682 sinh viên trong độ tuổi 17-26, tập trung chủ yếu ở lứa tuổi sinh viên.",notebooks/02_eda.ipynb#age,"N = 682, Mean = 21.39, SD = 2.86, Median = 21, Min-Max = 17-26",NA,M01,M02
+C02,"Mẫu nghiên cứu có sự chênh lệch giới tính, với nam giới chiếm tỷ lệ cao hơn nữ giới.",notebooks/02_eda.ipynb#gender,"Male = 61.3% (418/682), Female = 38.7% (264/682)",NA,M01,M02
+C03,"Phần lớn sinh viên thuộc nhóm trầm cảm tối thiểu đến nhẹ, nhưng tỷ lệ nhóm từ trung bình trở lên vẫn đáng kể.",notebooks/02_eda.ipynb#phq-severity,"Minimal = 30.2% (206), Mild = 22.7% (155), Moderate = 18.8% (128), Moderately severe = 18.3% (125), Severe = 10.0% (68)",NA,M01,M02
+C04,"Số lượng sinh viên có xu hướng giảm dần khi mức độ triệu chứng trầm cảm tăng từ tối thiểu lên nặng.",notebooks/02_eda.ipynb#phq-severity-dist,"Cumulative: 30.2% -> 52.9% -> 71.7% -> 90.0% -> 100.0%",NA,M01,M02
+C05,"Đa số sinh viên có chất lượng giấc ngủ ở mức Good hoặc Average, nhưng khoảng một phần ba rơi vào nhóm Bad hoặc Worst.",notebooks/02_eda.ipynb#sleep-quality,"Good+Average = 66.4% (238+215), Bad+Worst = 33.6% (143+86)",NA,M01,M02
+C06,"Áp lực học tập phân bố khá đa dạng, cao nhất ở mức Average và hai mức Average-Bad chiếm đa số.",notebooks/02_eda.ipynb#study-pressure,"Average = 31.1% (212/682), Good = 26.7% (182), Bad = 26.5% (181), Worst = 15.7% (107); Average+Bad = 57.6%",NA,M01,M02
+C07,"Áp lực tài chính cao nhất ở mức Average, trong khi nhóm chịu áp lực Bad-Worst chiếm hơn hai phần năm mẫu.",notebooks/02_eda.ipynb#financial-pressure,"Average = 32.6% (222/682), Good = 26.7% (182), Bad = 25.5% (174), Worst = 15.2% (104); Good+Average = 59.3%, Bad+Worst = 40.7%",NA,M01,M02
+C08,"Phân bố tần số mô tả cho thấy sự khác biệt rõ giữa các nhóm đặc điểm trên 682 sinh viên nhưng chưa đủ cơ sở kết luận nhân quả.",notebooks/02_eda.ipynb#conclusion,"N = 682, descriptive counts/percentages",NA,M01,M02
+C09,"Phân bố mức độ trầm cảm (PHQ_Severity_code) khác biệt có ý nghĩa thống kê giữa nam và nữ, nhưng mức liên kết yếu.",notebooks/02_eda.ipynb#chi-square,"chi2 = 11.180, df = 4, Cramer's V = 0.128, N = 682",0.025,M01,M02
+C10,"Nam giới tập trung ở mức trầm cảm tối thiểu cao hơn nữ giới, trong khi nữ giới có tỷ lệ nhỉnh hơn ở mức nhẹ và trung bình.",notebooks/02_eda.ipynb#chi-square,"Male L1=34.0% vs Female L1=24.2%; L2=27.3% vs 19.9%; L3=21.2% vs 17.2% (N=682)",0.025,M01,M02
+C11,"Tỷ lệ sinh viên ở mức trầm cảm nặng nhất (mức 5) giữa nam và nữ gần tương đương nhau.",notebooks/02_eda.ipynb#chi-square,"Male L5=9.6% (40/418) vs Female L5=10.6% (28/264)",0.025,M01,M02

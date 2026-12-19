@@ -1,6 +1,17 @@
-datasets: 
-  - file: data/processed/phq9_student_depression.csv
-    source: "Miraz, M. A. I., Mondal, S., & Ahmed, S. (2025). PHQ-9 Student Depression Dataset, Version 6. Mendeley Data. https://doi.org/10.17632/kkzjk253cy.6"
-    license: "CC BY 4.0"
-    redistributable: true
-    synthetic: false
+datasets: []
+version: 1
+datasets:
+  - id: phq9_5th_clean_6vars
+    path: data/processed/PHQ-9_Dataset_5th Clean (2).csv
+    source_file: PHQ-9_Dataset_5th
+    stage: processed
+    format: csv
+    encoding: utf-8
+    rows: 682
+    columns: 6
+    missing_values: 0
+    sha256_csv: 41737e14c4c8bb52fbd537e53681ea4352e453ca5e661b589e25e1a2661db0e9
+    target:
+      code_column: PHQ_Severity_code
+      description: "Mức độ trầm cảm PHQ-9 mã hóa 1..5"
+    data_dictionary: data/data_dictionary.csv

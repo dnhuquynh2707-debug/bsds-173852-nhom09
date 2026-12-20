@@ -1,0 +1,12 @@
+﻿Variable,VIF,Tolerance
+Age,1.01,0.99
+Gender_code_1,1.017,0.983
+Sleep_Quality_code_2,1.337,0.748
+Sleep_Quality_code_3,1.352,0.74
+Sleep_Quality_code_4,1.325,0.754
+Study_Pressure_code_2,1.531,0.653
+Study_Pressure_code_3,1.555,0.643
+Study_Pressure_code_4,1.523,0.657
+Financial_Pressure_code_2,1.521,0.658
+Financial_Pressure_code_3,1.539,0.65
+Financial_Pressure_code_4,1.442,0.693

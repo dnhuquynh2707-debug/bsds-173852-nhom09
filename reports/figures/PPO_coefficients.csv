@@ -1,0 +1,24 @@
+Predictor,Estimate,SE,Z,p,OR,Lower 95% CI,Upper 95% CI
+Age [PO],0.0207,0.0257,0.807,.420,1.021,0.971,1.074
+Sleep Quality: Average vs Good [PO],0.8509,0.1855,4.588,< .001,2.342,1.628,3.368
+Sleep Quality: Bad vs Good [PO],1.6870,0.2171,7.771,< .001,5.403,3.531,8.269
+Sleep Quality: Worst vs Good [PO],2.5579,0.2704,9.461,< .001,12.909,7.599,21.930
+Study Pressure: Average vs Good [PO],0.9093,0.2029,4.482,< .001,2.483,1.668,3.695
+Study Pressure: Bad vs Good [PO],1.8385,0.2161,8.507,< .001,6.287,4.116,9.603
+Study Pressure: Worst vs Good [PO],2.9220,0.2687,10.876,< .001,18.578,10.973,31.454
+Gender: Female vs Male (Y > 1),0.3253,0.2105,1.546,.122,1.384,0.916,2.091
+Financial Pressure: Average vs Good (Y > 1),0.3120,0.2350,1.328,.184,1.366,0.862,2.166
+Financial Pressure: Bad vs Good (Y > 1),1.1598,0.2825,4.106,< .001,3.189,1.833,5.548
+Financial Pressure: Worst vs Good (Y > 1),0.8104,0.3504,2.313,.021,2.249,1.132,4.469
+Gender: Female vs Male (Y > 2),-0.1136,0.1979,-0.574,.566,0.893,0.606,1.316
+Financial Pressure: Average vs Good (Y > 2),0.1726,0.2522,0.685,.494,1.188,0.725,1.948
+Financial Pressure: Bad vs Good (Y > 2),1.2522,0.2651,4.724,< .001,3.498,2.081,5.881
+Financial Pressure: Worst vs Good (Y > 2),1.7730,0.3350,5.293,< .001,5.889,3.054,11.354
+Gender: Female vs Male (Y > 3),-0.4379,0.2211,-1.980,.048,0.645,0.418,0.996
+Financial Pressure: Average vs Good (Y > 3),0.6861,0.3334,2.058,.040,1.986,1.033,3.817
+Financial Pressure: Bad vs Good (Y > 3),1.5138,0.3281,4.614,< .001,4.544,2.389,8.643
+Financial Pressure: Worst vs Good (Y > 3),1.9234,0.3610,5.327,< .001,6.844,3.373,13.889
+Gender: Female vs Male (Y > 4),-0.0894,0.3028,-0.295,.768,0.914,0.505,1.655
+Financial Pressure: Average vs Good (Y > 4),0.9528,0.5939,1.604,.109,2.593,0.810,8.304
+Financial Pressure: Bad vs Good (Y > 4),0.5819,0.5988,0.972,.331,1.789,0.553,5.787
+Financial Pressure: Worst vs Good (Y > 4),2.2656,0.5742,3.946,< .001,9.637,3.127,29.695

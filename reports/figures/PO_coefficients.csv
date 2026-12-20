@@ -1,0 +1,12 @@
+Predictor,Estimate,SE,Z,p,OR,Lower 95% CI,Upper 95% CI
+Age,0.0153,0.0254,0.600,.549,1.015,0.966,1.067
+Gender: Female vs Male,-0.0171,0.1500,-0.114,.909,0.983,0.733,1.319
+Sleep Quality: Average vs Good,0.8498,0.1843,4.610,< .001,2.339,1.630,3.357
+Sleep Quality: Bad vs Good,1.6961,0.2150,7.888,< .001,5.452,3.578,8.310
+Sleep Quality: Worst vs Good,2.5378,0.2655,9.560,< .001,12.652,7.520,21.288
+Study Pressure: Average vs Good,0.9248,0.2023,4.571,< .001,2.521,1.696,3.748
+Study Pressure: Bad vs Good,1.8529,0.2148,8.627,< .001,6.378,4.187,9.716
+Study Pressure: Worst vs Good,2.8832,0.2650,10.880,< .001,17.871,10.631,30.040
+Financial Pressure: Average vs Good,0.3662,0.1948,1.880,.060,1.442,0.985,2.113
+Financial Pressure: Bad vs Good,1.0940,0.2061,5.309,< .001,2.986,1.994,4.472
+Financial Pressure: Worst vs Good,1.6938,0.2520,6.722,< .001,5.440,3.320,8.915

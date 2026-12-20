@@ -24,16 +24,15 @@ Thay mỗi `[ĐIỀN ...]` bằng nội dung. Mục không áp dụng ghi `Khôn
 ## Phần B. Đánh giá đầy đủ
 
 **Riêng tư và bảo mật** (biện pháp đã thực hiện theo quy định áp dụng)
-
-[ĐIỀN M4: riêng tư và bảo mật]
+- Sử dụng bộ dữ liệu công khai PHQ-9 đã được ẩn danh hoàn toàn, không chứa thông tin định danh cá nhân (tên, mã số sinh viên, liên hệ). Không công khai các bản ghi riêng lẻ hoặc dữ liệu gốc chứa thông tin nhạy cảm lên GitHub; toàn bộ phân tích được thực hiện trên tệp tổng hợp.
 
 **Công bằng và sai lệch** (kết quả theo phân nhóm, giới hạn cỡ mẫu phân nhóm)
 
-[ĐIỀN M4: công bằng và sai lệch]
+- Mô hình đã đưa biến giới tính và độ tuổi vào phân tích để kiểm tra sự khác biệt theo phân nhóm. Tuy nhiên, dữ liệu có thể còn thiên lệch do thu thập thuận tiện trên một nhóm sinh viên nhất định và giả định đường song song bị vi phạm ở biến giới tính và áp lực tài chính (đã khắc phục một phần bằng mô hình PPO). Cỡ mẫu ở một số phân nhóm mức độ trầm cảm nặng còn nhỏ nên cần thận trọng khi khái quát hóa.
 
 **An toàn khi triển khai** (vai trò hỗ trợ, giám sát của người chuyên môn)
 
-[ĐIỀN M4: an toàn khi triển khai]
+- Kết quả nghiên cứu và mô hình chỉ đóng vai trò tham khảo, hỗ trợ sàng lọc ban đầu yếu tố nguy cơ, hoàn toàn không thay thế chẩn đoán lâm sàng. Mọi ứng dụng thực tế liên quan đến đánh giá và can thiệp trầm cảm đều phải có sự giám sát và đánh giá trực tiếp từ bác sĩ hoặc chuyên gia tâm lý.
 
 ## Tiêu chí đạt
 

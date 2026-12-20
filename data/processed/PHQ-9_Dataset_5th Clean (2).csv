@@ -1,4 +1,4 @@
-Age,Gender,PHQ_Severity_code,Sleep_Quality_code,Study_Pressure_code,Financial_Pressure_code
+Age,Gender_code,PHQ_Severity_code,Sleep_Quality_code,Study_Pressure_code,Financial_Pressure_code
 22,0,1,1,1,2
 25,0,4,4,3,2
 22,1,1,2,3,2

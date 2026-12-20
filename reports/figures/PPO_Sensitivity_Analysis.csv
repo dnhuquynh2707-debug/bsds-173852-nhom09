@@ -1,0 +1,6 @@
+Predictor,N (Full),N (After removal),Maximum |Δ OR| (%),Assessment
+Age,682,679,0.2808160611853675,Relatively stable
+Gender,682,679,2.5482850583549324,Relatively stable
+Sleep Quality,682,679,2.5460395006653607,Relatively stable
+Study Pressure,682,679,3.421848473237314,Relatively stable
+Financial Pressure,682,679,2.890443167741191,Relatively stable

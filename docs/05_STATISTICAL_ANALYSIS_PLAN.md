@@ -84,7 +84,9 @@ Thay mỗi `[ĐIỀN ...]` bằng nội dung. Mục không áp dụng ghi `Khôn
 - Phân biệt rõ kết quả phân tích chính và kết quả thăm dò trong báo cáo; không lựa chọn hoặc chỉ trình bày những kết quả có ý nghĩa thống kê
 ## Thay đổi so với kế hoạch
 **Thay đổi và lý do** (ngày, nội dung, lý do; không sửa đè kế hoạch cũ)
-[ĐIỀN M3: thay đổi và lý do]
+- **2026-12-01 (M3):** Bổ sung mô hình **Partial Proportional Odds (PPO)** sau khi kiểm định Brant cho thấy giả định đường song song (Proportional Odds) của mô hình PO ban đầu bị vi phạm ở cấp độ toàn mô hình (Omnibus χ²(15) = 33,445; p = 0,0041), cụ thể tại hai biến `Gender` (p = 0,0182) và `Financial_Pressure_code` (p = 0,0316).
+  - *Lý do:* Cho phép hệ số của hai biến vi phạm thay đổi theo từng ngưỡng mức độ trầm cảm, trong khi vẫn giữ hệ số chung cho các biến còn lại. Kết quả Likelihood Ratio Test (PPO vs. PO) cho thấy mô hình PPO cải thiện độ phù hợp có ý nghĩa thống kê (χ²(12) = 40,3404; p = 0,000063; AIC giảm từ 1704,419 xuống 1688,079).
+- **2026-12-01 (M3):** Bổ sung kiểm tra độ nhạy của mô hình sau khi loại bỏ 3 bản ghi trùng hoàn toàn (N = 682 xuống N = 679) để kiểm chứng tính ổn định của kết quả.]
 ## Tiêu chí đạt
 - Phương pháp khớp thiết kế và kiểu dữ liệu.
 - Thay đổi sau M2 được ghi riêng.

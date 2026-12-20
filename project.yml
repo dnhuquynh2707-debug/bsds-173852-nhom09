@@ -2,9 +2,9 @@
 title: "Phân tích mối liên hệ giữa các yếu tố nhân khẩu học và tâm lý – xã hội với mức độ triệu chứng trầm cảm ở sinh viên bằng hồi quy Logistic thứ bậc"
 milestone:  M4          # mốc đang làm: M1, M2, M3, M4
 members:                 # mỗi thành viên một mục; thêm hoặc xoá cho đúng sĩ số
-  - id: TV1
+  - id: M01
     github: "dnhuquynh2707-debug"
-  - id: TV2
+  - id: M02
     github: "nguyenthitham191286-sys"
 chapters: [3]             # chương giáo trình liên quan, ví dụ [3]
 data_type: "open"            # synthetic | open | restricted

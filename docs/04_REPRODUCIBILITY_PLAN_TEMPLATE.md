@@ -68,7 +68,7 @@ np.random.seed(SEED)
 - Ghi nhận các bước có sử dụng yếu tố ngẫu nhiên để bảo đảm khả năng đối chiếu kết quả giữa các lần chạy.
 **Kết quả chạy lại trên máy sạch** (ai chạy, ngày, kết quả, khác biệt)
 
-[ĐIỀN M3: kết quả chạy lại trên máy sạch]
+[Bạn cùng lớp chạy thử, 13/12/2026, kết quả đúng ]
 
 ## Tiêu chí đạt
 - Chạy lại được trên môi trường mới; nhóm từ 2 người thì do người không viết mã thực hiện.

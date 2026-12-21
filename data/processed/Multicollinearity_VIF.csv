@@ -1,0 +1,12 @@
+Predictor,VIF,Tolerance
+Study_Pressure_Bad,1.555,0.643
+Financial_Pressure_Bad,1.539,0.65
+Study_Pressure_Average,1.531,0.653
+Study_Pressure_Worst,1.523,0.657
+Financial_Pressure_Average,1.521,0.658
+Financial_Pressure_Worst,1.442,0.693
+Sleep_Quality_Bad,1.352,0.74
+Sleep_Quality_Average,1.337,0.748
+Sleep_Quality_Worst,1.325,0.754
+Gender_Female,1.017,0.983
+Age,1.01,0.99

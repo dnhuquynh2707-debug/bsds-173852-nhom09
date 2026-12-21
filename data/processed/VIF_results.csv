@@ -1,0 +1,12 @@
+Variable,VIF
+Study_Pressure_Bad,1.555
+Financial_Pressure_Bad,1.539
+Study_Pressure_Average,1.531
+Study_Pressure_Worst,1.523
+Financial_Pressure_Average,1.521
+Financial_Pressure_Worst,1.442
+Sleep_Quality_Bad,1.352
+Sleep_Quality_Average,1.337
+Sleep_Quality_Worst,1.325
+Gender_Female,1.017
+Age,1.01

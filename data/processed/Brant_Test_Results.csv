@@ -1,0 +1,13 @@
+Test / Variable,χ²,df,p,Decision (α = 0.05)
+Omnibus,99.722,33,< .001,Violated
+Age,3.239,3,0.356,Holds
+Gender: Female vs Male,10.112,3,0.018,Violated
+Sleep Quality: Average vs Good,4.447,3,0.217,Holds
+Sleep Quality: Bad vs Good,5.786,3,0.123,Holds
+Sleep Quality: Worst vs Good,2.155,3,0.541,Holds
+Study Pressure: Average vs Good,0.998,3,0.802,Holds
+Study Pressure: Bad vs Good,0.603,3,0.896,Holds
+Study Pressure: Worst vs Good,17.098,3,< .001,Violated
+Financial Pressure: Average vs Good,3.340,3,0.342,Holds
+Financial Pressure: Bad vs Good,4.490,3,0.213,Holds
+Financial Pressure: Worst vs Good,19.141,3,< .001,Violated

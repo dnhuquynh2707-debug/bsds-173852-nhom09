@@ -4,4 +4,13 @@ data/processed/PHQ-9_Dataset_5th Clean (2).csv,Gender_code,"Giới tính tự b�
 data/processed/PHQ-9_Dataset_5th Clean (2).csv,PHQ_Severity_code,"Mã mức độ trầm cảm theo PHQ-9 (1=Minimal, 2=Mild, 3=Moderate, 4=Moderately severe, 5=Severe)",integer,code,1..5
 data/processed/PHQ-9_Dataset_5th Clean (2).csv,Sleep_Quality_code,"Mã chất lượng giấc ngủ tự báo cáo (1=Good, 2=Average, 3=Bad, 4=Worst)",integer,code,1..4
 data/processed/PHQ-9_Dataset_5th Clean (2).csv,Study_Pressure_code,"Mã áp lực học tập tự báo cáo (1=Good, 2=Average, 3=Bad, 4=Worst)",integer,code,1..4
-data/processed/PHQ-9_Dataset_5th Clean (2).csv,Financial_Pressure_code,"Mã áp lực tài chính tự báo cáo (1=Good, 2=Average, 3=Bad, 4=Worst)",integer,code,1..4
+data/processed/PHQ-9_Dataset_5th Clean (2).csv,Financial_Pressure_code,"Mã áp lực tài chính tự báo cáo (1=Good, 2=Average, 3=Bad, 4=Worst)",integer,code,1..4data/processed/PHQ9_Dataset_Dummy_Coded.csv,Gender_code_1,"Biến giả (0/1) cho giới tính mức mã 1=Female (nhóm tham chiếu: 0=Male)",integer,binary,0..1
+data/processed/PHQ9_Dataset_Dummy_Coded.csv,Sleep_Quality_code_2,"Biến giả (0/1) cho chất lượng giấc ngủ mức mã 2=Average (nhóm tham chiếu: 1=Good)",integer,binary,0..1
+data/processed/PHQ9_Dataset_Dummy_Coded.csv,Sleep_Quality_code_3,"Biến giả (0/1) cho chất lượng giấc ngủ mức mã 3=Bad (nhóm tham chiếu: 1=Good)",integer,binary,0..1
+data/processed/PHQ9_Dataset_Dummy_Coded.csv,Sleep_Quality_code_4,"Biến giả (0/1) cho chất lượng giấc ngủ mức mã 4=Worst (nhóm tham chiếu: 1=Good)",integer,binary,0..1
+data/processed/PHQ9_Dataset_Dummy_Coded.csv,Study_Pressure_code_2,"Biến giả (0/1) cho áp lực học tập mức mã 2=Average (nhóm tham chiếu: 1=Good)",integer,binary,0..1
+data/processed/PHQ9_Dataset_Dummy_Coded.csv,Study_Pressure_code_3,"Biến giả (0/1) cho áp lực học tập mức mã 3=Bad (nhóm tham chiếu: 1=Good)",integer,binary,0..1
+data/processed/PHQ9_Dataset_Dummy_Coded.csv,Study_Pressure_code_4,"Biến giả (0/1) cho áp lực học tập mức mã 4=Worst (nhóm tham chiếu: 1=Good)",integer,binary,0..1
+data/processed/PHQ9_Dataset_Dummy_Coded.csv,Financial_Pressure_code_2,"Biến giả (0/1) cho áp lực tài chính mức mã 2=Average (nhóm tham chiếu: 1=Good)",integer,binary,0..1
+data/processed/PHQ9_Dataset_Dummy_Coded.csv,Financial_Pressure_code_3,"Biến giả (0/1) cho áp lực tài chính mức mã 3=Bad (nhóm tham chiếu: 1=Good)",integer,binary,0..1
+data/processed/PHQ9_Dataset_Dummy_Coded.csv,Financial_Pressure_code_4,"Biến giả (0/1) cho áp lực tài chính mức mã 4=Worst (nhóm tham chiếu: 1=Good)",integer,binary,0..1

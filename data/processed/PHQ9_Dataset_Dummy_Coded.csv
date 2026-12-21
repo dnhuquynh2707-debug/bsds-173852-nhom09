@@ -1,4 +1,4 @@
-Age,PHQ_Severity_code,Gender_code_1,Sleep_Quality_code_2,Sleep_Quality_code_3,Sleep_Quality_code_4,Study_Pressure_code_2,Study_Pressure_code_3,Study_Pressure_code_4,Financial_Pressure_code_2,Financial_Pressure_code_3,Financial_Pressure_code_4
+Age,PHQ_Severity_code,Gender_Female,Sleep_Quality_Average,Sleep_Quality_Bad,Sleep_Quality_Worst,Study_Pressure_Average,Study_Pressure_Bad,Study_Pressure_Worst,Financial_Pressure_Average,Financial_Pressure_Bad,Financial_Pressure_Worst
 22,1,0,0,0,0,0,0,0,1,0,0
 25,4,0,0,0,1,0,1,0,1,0,0
 22,1,1,1,0,0,0,1,0,1,0,0
